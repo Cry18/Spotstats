@@ -1,0 +1,100 @@
+{
+  "info": {
+    "name": "SpotStats API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" }
+  ],
+  "item": [
+    {
+      "name": "1. Inserisci Brani",
+      "item": [
+        {
+          "name": "POST Blinding Lights",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{baseUrl}}/api/brani", "host": ["{{baseUrl}}"], "path": ["api", "brani"] },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"dataUscita\": \"29/11/2019\",\n  \"brano\": \"Blinding Lights\",\n  \"artista\": \"The Weeknd\",\n  \"streams\": 4200000000,\n  \"posizioneClassifica\": 1,\n  \"durata\": \"3:22\",\n  \"download\": 18000000,\n  \"like\": 9500000,\n  \"saves\": 22000000\n}"
+            }
+          }
+        },
+        {
+          "name": "POST Shape of You",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{baseUrl}}/api/brani", "host": ["{{baseUrl}}"], "path": ["api", "brani"] },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"dataUscita\": \"06/01/2017\",\n  \"brano\": \"Shape of You\",\n  \"artista\": \"Ed Sheeran\",\n  \"streams\": 3900000000,\n  \"posizioneClassifica\": 2,\n  \"durata\": \"3:54\",\n  \"download\": 21000000,\n  \"like\": 11200000,\n  \"saves\": 28000000\n}"
+            }
+          }
+        },
+        {
+          "name": "POST APT.",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{baseUrl}}/api/brani", "host": ["{{baseUrl}}"], "path": ["api", "brani"] },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"dataUscita\": \"18/10/2024\",\n  \"brano\": \"APT.\",\n  \"artista\": \"Rose & Bruno Mars\",\n  \"streams\": 2800000000,\n  \"posizioneClassifica\": 3,\n  \"durata\": \"2:37\",\n  \"download\": 11000000,\n  \"like\": 8100000,\n  \"saves\": 19500000\n}"
+            }
+          }
+        },
+        {
+          "name": "POST As It Was",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{baseUrl}}/api/brani", "host": ["{{baseUrl}}"], "path": ["api", "brani"] },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"dataUscita\": \"01/04/2022\",\n  \"brano\": \"As It Was\",\n  \"artista\": \"Harry Styles\",\n  \"streams\": 2600000000,\n  \"posizioneClassifica\": 4,\n  \"durata\": \"2:37\",\n  \"download\": 9800000,\n  \"like\": 7400000,\n  \"saves\": 17200000\n}"
+            }
+          }
+        },
+        {
+          "name": "POST Espresso",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "url": { "raw": "{{baseUrl}}/api/brani", "host": ["{{baseUrl}}"], "path": ["api", "brani"] },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"dataUscita\": \"05/04/2024\",\n  \"brano\": \"Espresso\",\n  \"artista\": \"Sabrina Carpenter\",\n  \"streams\": 1900000000,\n  \"posizioneClassifica\": 5,\n  \"durata\": \"2:55\",\n  \"download\": 7500000,\n  \"like\": 6200000,\n  \"saves\": 14000000\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Visualizza Brani",
+      "item": [
+        {
+          "name": "GET Tutti i brani",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{baseUrl}}/api/brani", "host": ["{{baseUrl}}"], "path": ["api", "brani"] }
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Esporta CSV per Power BI",
+      "item": [
+        {
+          "name": "GET Export classifica_brani.csv",
+          "request": {
+            "method": "GET",
+            "url": { "raw": "{{baseUrl}}/api/export/classifica", "host": ["{{baseUrl}}"], "path": ["api", "export", "classifica"] }
+          }
+        }
+      ]
+    }
+  ]
+}
